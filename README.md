@@ -45,7 +45,7 @@ These results are conditional on the model's assumptions and illustrative parame
 
 ---
 
-## Model and Methodology
+## 2. Model and Methodology
 
 The model allocates computational capacity across two tasks, \(A\) and \(B\), subject to a finite capacity constraint.
 
@@ -60,7 +60,6 @@ The analysis proceeds in four stages:
 
 [Continue with the detailed mathematical formulation below.]
 
-## 2. Model Setup
 
 Consider two heterogeneous AI tasks, indexed by $i \in \lbrace A,B \rbrace$.
 
