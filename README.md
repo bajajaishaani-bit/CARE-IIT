@@ -1,6 +1,6 @@
 # Thinking at a Cost
 ### Optimising AI Computation under Environmental Externalities
-Aishaani Bajaj, University of Petroleum and Energy Studies, *Conference: IIT Roorkee: CARE*
+#### Aishaani Bajaj, University of Petroleum and Energy Studies, *Conference: IIT Roorkee: CARE*
 
 A theoretical model of how scarce computational resources should be allocated across heterogeneous AI tasks when environmental costs are internalised.
 
