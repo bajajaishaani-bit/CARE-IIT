@@ -1,31 +1,64 @@
-# Thinking at a Cost: Optimising AI Computation under Environmental Externalities
-
-**A theoretical model of computational resource allocation across heterogeneous AI tasks**
-
+# Thinking at a Cost
+### Optimising AI Computation under Environmental Externalities
 Aishaani Bajaj, University of Petroleum and Energy Studies, *Conference: IIT Roorkee: CARE*
 
----
+A theoretical model of how scarce computational resources should be allocated across heterogeneous AI tasks when environmental costs are internalised.
 
-## 1. Overview
-
-Artificial intelligence relies on computational infrastructure whose expansion is associated with environmental pressures, including electricity consumption, cooling requirements and water use. However, computational resources are finite, and different AI tasks generate different levels of economic benefit while imposing different computational and environmental costs.
-
-This project develops a theoretical optimisation framework to examine how scarce computational resources should be allocated across heterogeneous AI tasks when environmental externalities are incorporated into decision-making.
-
-We compare two allocation regimes:
-
-1. **Unpriced allocation:** computational resources are allocated to maximise private surplus, without accounting for environmental damage.
-2. **Socially optimal allocation:** environmental damage is internalised in the objective function.
-
-The central question is:
-
-> *How does incorporating environmental externalities change the composition and overall scale of optimal computational resource allocation?*
-
-This repository contains the mathematical formulation, analytical derivations, numerical implementation, comparative statics and scenario-based robustness checks accompanying the research poster.
-
-**Important:** The numerical parameters are illustrative and chosen to demonstrate the model's economic mechanisms. They are not empirically estimated or calibrated to observed AI infrastructure data.
+This project studies the allocation of finite computational capacity between two AI tasks with different marginal benefits, direct costs, and environmental intensities. It compares a private-return benchmark with a socially optimal allocation under convex environmental damage.
 
 ---
+
+## Research at a Glance
+
+**Research question:** How does internalising environmental externalities change both the composition and the scale of AI computation?
+
+**Model:** A constrained welfare-maximisation problem with diminishing task-level returns, heterogeneous environmental intensities, and convex aggregate environmental damage.
+
+**Method:** Analytical optimisation using first-order and Karush–Kuhn–Tucker conditions, concavity-based validation, and numerical sensitivity analysis.
+
+### Main Results
+
+Under the illustrative baseline parameterisation:
+
+- The unpriced allocation is **(4.50, 3.50)**, exhausting the computational capacity of 8 units.
+- The socially optimal allocation shifts computation towards the less environmentally intensive task, yielding **(1.82, 4.85)**.
+- Total computation falls by approximately **16.6%**, while the model's environmental-burden measure falls by approximately **38.6%**.
+- Evaluated under the same social-welfare objective, the optimum improves welfare by approximately **8.97 model units** relative to the unpriced allocation.
+
+These results are conditional on the model's assumptions and illustrative parameter values; they are not empirical estimates of AI infrastructure's environmental footprint.
+
+---
+
+## Visual Results
+
+### Allocation under Private and Social Objectives
+
+![Allocation comparison](Figure_1_Allocation_Comparison.png)
+
+### Environmental Impact
+
+![Environmental impact](Figure_2_Environmental_Impact.png)
+
+### Social Welfare
+
+![Social welfare](Figure_3_Social_Welfare.png)
+
+---
+
+## Model and Methodology
+
+The model allocates computational capacity across two tasks, \(A\) and \(B\), subject to a finite capacity constraint.
+
+Each task generates diminishing marginal benefits and incurs a direct computational cost. Computation also generates an environmental burden, which enters the social objective through a convex damage function.
+
+The analysis proceeds in four stages:
+
+1. Formulate the private and social welfare objectives.
+2. Derive the optimality conditions and complementary-slackness conditions.
+3. Establish the uniqueness of the social optimum through strict concavity.
+4. Validate the numerical solution and examine sensitivity to key parameters.
+
+[Continue with the detailed mathematical formulation below.]
 
 ## 2. Model Setup
 
